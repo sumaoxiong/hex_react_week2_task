@@ -8,7 +8,7 @@ const API_PATH = import.meta.env.VITE_API_PATH;
 
 function App() {
   const [formData, setFormData] = useState({
-    username: "a39635322@gmail.com", //TEMP:測試用帳號，後續正式版需刪除
+    username: "", //TEMP:測試用帳號，後續正式版需刪除
     password: "",
   });
   const [isAuth, setIsAuth] = useState(false); //預設登入狀態為否
